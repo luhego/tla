@@ -1,0 +1,10 @@
+# TLC logs, counterexamples, and checkpoints
+*.out
+*_trace_*.tlc
+states/
+
+# TLA+ Toolbox project data
+*.toolbox/
+
+# macOS metadata
+.DS_Store
